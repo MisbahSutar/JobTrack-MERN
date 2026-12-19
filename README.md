@@ -219,14 +219,15 @@ Suggested Code0 prompts:
 
 ## Screenshots / demonstration
 
-Before submission, add your own screenshots to a folder such as `docs/screenshots/` and embed them here. Suggested screenshots:
-- Dashboard with summary cards
-- Application list with search/filter
-- Add/edit application form
-- Successful validation or API test
+### Dashboard
 
-Optional: record a short screen demonstration and add its shareable link here.
+![JobTrack Dashboard](docs/screenshots/dashboard.png)
 
+### Additional screenshots
+
+More screenshots of the application list, search/filter functionality and application form can be added here.
+
+Optional: Record a short screen demonstration and add its shareable link here.
 ## Known limitations
 
 - This assessment version does not include user authentication; application records are shared by the configured database.
