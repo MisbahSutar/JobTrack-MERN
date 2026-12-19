@@ -207,8 +207,8 @@ The assessment asks for 3–5 real development activities using the Code0 VS Cod
 | 2. React component review | Asked CodeZero to review React components, form validation, imports and runtime errors without modifying files. | Inspected App.jsx, found the missing X icon import, added it and refreshed the frontend. | Fixed the missing import and confirmed the dashboard loaded without errors. |
 
 | 3. API implementation/review | Asked CodeZero to review Express API routes, input validation and error handling without modifying files. | Inspected validation.js, improved input, URL and date validation, added four test cases and ran npm test. | Strengthened server-side validation and verified all 8 backend tests passed. |
-| 4. MongoDB integration/debugging | [Fill in] | [Checked database and persistence] | [Actual result] |
-| 5. Validation/testing/refactoring | [Fill in] | [Ran tests and tried invalid input] | [Actual result] |
+| 4. Backend API review | Asked CodeZero to review GET, POST, PUT and DELETE routes, validation, error handling and security without modifying files. | Reviewed the findings and understood issues such as missing authentication, regex search and malformed input handling. | Understood the API workflow and identified improvements needed before deployment. |
+| 5. Backend test suite review | Asked CodeZero to explain the 8 backend tests and identify missing edge cases without modifying files. | Reviewed the existing tests and suggestions for URL, date, field-length and invalid-input cases. | Understood the test coverage and identified the need for additional validation and API integration tests. |
 
 Suggested Code0 prompts:
 - "Explain the structure of this MERN project and the data flow between React, Express and MongoDB. Do not modify files."
